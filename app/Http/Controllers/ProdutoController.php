@@ -45,7 +45,9 @@ class ProdutoController extends Controller
             'precoUnitario' => 'required',
             'precoVenda' => 'required',
         ]);
+
         Produto::create($request->all());
+
         return redirect()->route('produtos.index')
             ->with('success','Produto criado com sucesso.');
     }

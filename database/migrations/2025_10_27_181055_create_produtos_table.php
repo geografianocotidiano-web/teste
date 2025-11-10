@@ -17,6 +17,9 @@ return new class extends Migration
             $table->integer('qtd');
             $table->float('precoUnitario');
             $table->float('precoVenda');
+            $table->timestamps();
+            //$table->timestamps('updated_at');
+            //$table->timestamps('created_at');
         });
     }
 
